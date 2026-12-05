@@ -17,10 +17,10 @@
         "BCI startup"
       ],
       "metrics": {
-        "points": 35,
-        "comments": 31
+        "points": 36,
+        "comments": 34
       },
-      "signalScore": 76.5,
+      "signalScore": 80,
       "access": {
         "metric": "access_views",
         "currentYear": 2026,
@@ -52,6 +52,35 @@
         "comments": 1
       },
       "signalScore": 42.5,
+      "access": {
+        "metric": "access_views",
+        "currentYear": 2026,
+        "previousYear": 2025,
+        "currentValue": null,
+        "previousValue": null,
+        "delta": null,
+        "growthRate": null,
+        "available": false,
+        "reason": "access metrics not configured"
+      }
+    },
+    {
+      "id": "50731291",
+      "kind": "startup_hn_signal",
+      "title": "Show HN: Regentis – A self-learning process mining model",
+      "summary": "Matched Hacker News query: BCI startup",
+      "url": "https://regentis.ai/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50731291",
+      "publishedAt": "2026-12-02T16:24:17.000Z",
+      "source": "Hacker News",
+      "relevanceKeywords": [
+        "BCI startup"
+      ],
+      "metrics": {
+        "points": 9,
+        "comments": 5
+      },
+      "signalScore": 37.5,
       "access": {
         "metric": "access_views",
         "currentYear": 2026,
@@ -187,66 +216,6 @@
       }
     },
     {
-      "id": "49578928",
-      "kind": "startup_hn_signal",
-      "title": "China completes first commercial brain-computer interface implant",
-      "summary": "Matched Hacker News query: brain-computer interface",
-      "url": "https://www.scmp.com/tech/big-tech/article/3360684/china-completes-worlds-first-commercial-brain-computer-interface-implant",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49578928",
-      "publishedAt": "2026-09-05T17:50:18.000Z",
-      "source": "Hacker News",
-      "relevanceKeywords": [
-        "brain-computer interface",
-        "brain",
-        "brain-computer interface"
-      ],
-      "metrics": {
-        "points": 5,
-        "comments": 1
-      },
-      "signalScore": 29.5,
-      "access": {
-        "metric": "access_views",
-        "currentYear": 2026,
-        "previousYear": 2025,
-        "currentValue": null,
-        "previousValue": null,
-        "delta": null,
-        "growthRate": null,
-        "available": false,
-        "reason": "access metrics not configured"
-      }
-    },
-    {
-      "id": "50731291",
-      "kind": "startup_hn_signal",
-      "title": "Show HN: Regentis – A self-learning process mining model",
-      "summary": "Matched Hacker News query: BCI startup",
-      "url": "https://regentis.ai/",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50731291",
-      "publishedAt": "2026-12-02T16:24:17.000Z",
-      "source": "Hacker News",
-      "relevanceKeywords": [
-        "BCI startup"
-      ],
-      "metrics": {
-        "points": 1,
-        "comments": 0
-      },
-      "signalScore": 28.5,
-      "access": {
-        "metric": "access_views",
-        "currentYear": 2026,
-        "previousYear": 2025,
-        "currentValue": null,
-        "previousValue": null,
-        "delta": null,
-        "growthRate": null,
-        "available": false,
-        "reason": "access metrics not configured"
-      }
-    },
-    {
       "id": "50730448",
       "kind": "startup_hn_signal",
       "title": "Show HN: Desktop app where my coding agents sort it out without me",
@@ -254,6 +223,64 @@
       "url": "https://github.com/novadeck-org/novadeck",
       "discussionUrl": "https://news.ycombinator.com/item?id=50730448",
       "publishedAt": "2026-12-02T15:35:35.000Z",
+      "source": "Hacker News",
+      "relevanceKeywords": [
+        "BCI startup"
+      ],
+      "metrics": {
+        "points": 2,
+        "comments": 0
+      },
+      "signalScore": 29,
+      "access": {
+        "metric": "access_views",
+        "currentYear": 2026,
+        "previousYear": 2025,
+        "currentValue": null,
+        "previousValue": null,
+        "delta": null,
+        "growthRate": null,
+        "available": false,
+        "reason": "access metrics not configured"
+      }
+    },
+    {
+      "id": "50665232",
+      "kind": "startup_hn_signal",
+      "title": "Ask HN: Is Claude Code nerfing AI and agent-harness projects?",
+      "summary": "Matched Hacker News query: BCI startup",
+      "url": "https://news.ycombinator.com/item?id=50665232",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50665232",
+      "publishedAt": "2026-11-27T10:27:39.000Z",
+      "source": "Hacker News",
+      "relevanceKeywords": [
+        "BCI startup"
+      ],
+      "metrics": {
+        "points": 8,
+        "comments": 5
+      },
+      "signalScore": 29,
+      "access": {
+        "metric": "access_views",
+        "currentYear": 2026,
+        "previousYear": 2025,
+        "currentValue": null,
+        "previousValue": null,
+        "delta": null,
+        "growthRate": null,
+        "available": false,
+        "reason": "access metrics not configured"
+      }
+    },
+    {
+      "id": "50746858",
+      "kind": "startup_hn_signal",
+      "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+      "summary": "Matched Hacker News query: BCI startup",
+      "url": "https://github.com/gitkb/meta",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50746858",
+      "publishedAt": "2026-12-03T15:07:59.000Z",
       "source": "Hacker News",
       "relevanceKeywords": [
         "BCI startup"
@@ -323,37 +350,6 @@
       "metrics": {
         "points": 4,
         "comments": 0
-      },
-      "signalScore": 28,
-      "access": {
-        "metric": "access_views",
-        "currentYear": 2026,
-        "previousYear": 2025,
-        "currentValue": null,
-        "previousValue": null,
-        "delta": null,
-        "growthRate": null,
-        "available": false,
-        "reason": "access metrics not configured"
-      }
-    },
-    {
-      "id": "49553421",
-      "kind": "startup_hn_signal",
-      "title": "A common measure of communication for thought-to-text brain-computer interfaces",
-      "summary": "Matched Hacker News query: brain-computer interface",
-      "url": "https://twitter.com/DulhanJay/status/2095549128357122522",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49553421",
-      "publishedAt": "2026-09-03T17:17:20.000Z",
-      "source": "Hacker News",
-      "relevanceKeywords": [
-        "brain-computer interface",
-        "brain",
-        "brain-computer interface"
-      ],
-      "metrics": {
-        "points": 2,
-        "comments": 1
       },
       "signalScore": 28,
       "access": {
@@ -555,6 +551,37 @@
       }
     },
     {
+      "id": "49578928",
+      "kind": "startup_hn_signal",
+      "title": "China completes first commercial brain-computer interface implant",
+      "summary": "Matched Hacker News query: brain-computer interface",
+      "url": "https://www.scmp.com/tech/big-tech/article/3360684/china-completes-worlds-first-commercial-brain-computer-interface-implant",
+      "discussionUrl": "https://news.ycombinator.com/item?id=49578928",
+      "publishedAt": "2026-09-05T17:50:18.000Z",
+      "source": "Hacker News",
+      "relevanceKeywords": [
+        "brain-computer interface",
+        "brain",
+        "brain-computer interface"
+      ],
+      "metrics": {
+        "points": 5,
+        "comments": 1
+      },
+      "signalScore": 24.5,
+      "access": {
+        "metric": "access_views",
+        "currentYear": 2026,
+        "previousYear": 2025,
+        "currentValue": null,
+        "previousValue": null,
+        "delta": null,
+        "growthRate": null,
+        "available": false,
+        "reason": "access metrics not configured"
+      }
+    },
+    {
       "id": "49037725",
       "kind": "startup_hn_signal",
       "title": "Show HN: Jixp, a Lisp DSL for describing Jax neural nets",
@@ -739,6 +766,37 @@
       }
     },
     {
+      "id": "49553421",
+      "kind": "startup_hn_signal",
+      "title": "A common measure of communication for thought-to-text brain-computer interfaces",
+      "summary": "Matched Hacker News query: brain-computer interface",
+      "url": "https://twitter.com/DulhanJay/status/2095549128357122522",
+      "discussionUrl": "https://news.ycombinator.com/item?id=49553421",
+      "publishedAt": "2026-09-03T17:17:20.000Z",
+      "source": "Hacker News",
+      "relevanceKeywords": [
+        "brain-computer interface",
+        "brain",
+        "brain-computer interface"
+      ],
+      "metrics": {
+        "points": 2,
+        "comments": 1
+      },
+      "signalScore": 23,
+      "access": {
+        "metric": "access_views",
+        "currentYear": 2026,
+        "previousYear": 2025,
+        "currentValue": null,
+        "previousValue": null,
+        "delta": null,
+        "growthRate": null,
+        "available": false,
+        "reason": "access metrics not configured"
+      }
+    },
+    {
       "id": "48608788",
       "kind": "startup_hn_signal",
       "title": "Longterm use of intracortical brain–computer interface for speech&cursor control",
@@ -844,68 +902,6 @@
         "brain-computer interface",
         "brain",
         "brain-computer interface"
-      ],
-      "metrics": {
-        "points": 3,
-        "comments": 0
-      },
-      "signalScore": 22.5,
-      "access": {
-        "metric": "access_views",
-        "currentYear": 2026,
-        "previousYear": 2025,
-        "currentValue": null,
-        "previousValue": null,
-        "delta": null,
-        "growthRate": null,
-        "available": false,
-        "reason": "access metrics not configured"
-      }
-    },
-    {
-      "id": "47846089",
-      "kind": "startup_hn_signal",
-      "title": "The first neural interface that transforms your thoughts into text",
-      "summary": "Matched Hacker News query: neural interface",
-      "url": "https://sabi.com/",
-      "discussionUrl": "https://news.ycombinator.com/item?id=47846089",
-      "publishedAt": "2026-04-21T08:24:38.000Z",
-      "source": "Hacker News",
-      "relevanceKeywords": [
-        "neural interface",
-        "neural",
-        "neural interface"
-      ],
-      "metrics": {
-        "points": 3,
-        "comments": 0
-      },
-      "signalScore": 22.5,
-      "access": {
-        "metric": "access_views",
-        "currentYear": 2026,
-        "previousYear": 2025,
-        "currentValue": null,
-        "previousValue": null,
-        "delta": null,
-        "growthRate": null,
-        "available": false,
-        "reason": "access metrics not configured"
-      }
-    },
-    {
-      "id": "47672141",
-      "kind": "startup_hn_signal",
-      "title": "Elon Musk, Quantum Microtubules, and the Race for the Conscious Machine",
-      "summary": "Matched Hacker News query: neural interface",
-      "url": "https://news.ycombinator.com/item?id=47672141",
-      "discussionUrl": "https://news.ycombinator.com/item?id=47672141",
-      "publishedAt": "2026-04-07T08:15:13.000Z",
-      "source": "Hacker News",
-      "relevanceKeywords": [
-        "neural interface",
-        "neural",
-        "neural interface"
       ],
       "metrics": {
         "points": 3,
