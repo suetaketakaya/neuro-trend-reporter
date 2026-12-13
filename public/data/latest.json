@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:39:53.886Z",
+  "generatedAt": "2026-12-13T08:54:44.055Z",
   "compare": {
     "currentYear": 2026,
     "previousYear": 2025
@@ -12,1096 +12,28 @@
   "sections": [
     {
       "section": "papers",
-      "title": "Papers",
-      "description": "Recent and citation-growing neuroscience-related papers from OpenAlex.",
-      "sourceCount": 1,
+      "title": "papers",
+      "description": "Collector failed.",
+      "sourceCount": 0,
+      "error": "HTTP 429 for https://api.openalex.org/works?search=neuroscience&filter=type%3Aarticle%2Cfrom_publication_date%3A2026-06-16%2Cto_publication_date%3A2026-12-13&sort=publication_date%3Adesc&per-page=40&select=id%2Cdoi%2Cdisplay_name%2Cpublication_date%2Ccited_by_count%2Ccounts_by_year%2Cauthorships%2Cprimary_location%2Copen_access%2Cabstract_inverted_index",
+      "items": []
+    },
+    {
+      "section": "news",
+      "title": "Research News",
+      "description": "Brain and neuroscience related research news from configured RSS feeds.",
+      "sourceCount": 4,
       "items": [
         {
-          "id": "https://openalex.org/W4309674289",
-          "kind": "paper",
-          "title": "Survey of Hallucination in Natural Language Generation",
-          "summary": "Natural Language Generation (NLG) has improved exponentially in recent years thanks to the development of sequence-to-sequence deep learning technologies such as Transformer-based language models. This advancement has led to more fluent and coherent NLG, leading to improved development in downstream tasks such as abstractive summarization, dialogue generation, and data-to-text generation. However, it is also apparent that deep learning based generation is prone to hallucinate unintended text, which degrades the system performance and fails to meet user expectations in many real-world scenarios",
-          "url": "https://doi.org/10.1145/3571730",
-          "publishedAt": "2023-03-03T00:00:00.000Z",
-          "source": "ACM Computing Surveys",
-          "authors": [
-            "Ziwei Ji",
-            "Nayeon Lee",
-            "Rita Frieske",
-            "Tiezheng Yu",
-            "Dan Su"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://arxiv.org/pdf/2202.03629"
-          },
-          "metrics": {
-            "citedByCount": 12352
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 6696,
-            "previousValue": 2996,
-            "delta": 3700,
-            "growthRate": 1.235,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 3704,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W4239510810",
-          "kind": "paper",
-          "title": "Support-Vector Networks",
-          "summary": "",
-          "url": "https://doi.org/10.1007/bf00994018",
-          "publishedAt": "1995-09-01T00:00:00.000Z",
-          "source": "Machine Learning",
-          "authors": [
-            "Corinna Cortes",
-            "Vladimir N. Vapnik"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://link.springer.com/content/pdf/10.1007/BF00994018.pdf"
-          },
-          "metrics": {
-            "citedByCount": 75358
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 9299,
-            "previousValue": 7234,
-            "delta": 2065,
-            "growthRate": 0.2855,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 2069,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2560647685",
-          "kind": "paper",
-          "title": "Overcoming catastrophic forgetting in neural networks",
-          "summary": "The ability to learn tasks in a sequential fashion is crucial to the development of artificial intelligence. Until now neural networks have not been capable of this and it has been widely thought that catastrophic forgetting is an inevitable feature of connectionist models. We show that it is possible to overcome this limitation and train networks that can maintain expertise on tasks that they have not experienced for a long time. Our approach remembers old tasks by selectively slowing down learning on the weights important for those tasks. We demonstrate our approach is scalable and effective",
-          "url": "https://doi.org/10.1073/pnas.1611835114",
-          "publishedAt": "2017-03-14T00:00:00.000Z",
-          "source": "Proceedings of the National Academy of Sciences",
-          "authors": [
-            "James Kirkpatrick",
-            "Razvan Pascanu",
-            "Neil C. Rabinowitz",
-            "Joel Veness",
-            "Guillaume Desjardins"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5380101/"
-          },
-          "metrics": {
-            "citedByCount": 13581
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 4152,
-            "previousValue": 2638,
-            "delta": 1514,
-            "growthRate": 0.5739,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neural"
-          ],
-          "signalScore": 1522,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2212660284",
-          "kind": "paper",
-          "title": "A kernel two-sample test",
-          "summary": "We propose a framework for analyzing and comparing distributions, which we use to construct statistical tests to determine if two samples are drawn from different distributions. Our test statistic is the largest difference in expectations over functions in the unit ball of a reproducing kernel Hilbert space (RKHS), and is called the maximum mean discrepancy (MMD). We present two distribution-free tests based on large deviation bounds for the MMD, and a third test based on the asymptotic distribution of this statistic. The MMD can be computed in quadratic time, although efficient linear time ap",
-          "url": "http://is.tuebingen.mpg.de/fileadmin/user_upload/files/publications/2012/gretton12a.pdf",
-          "publishedAt": "2012-03-01T00:00:00.000Z",
-          "source": "Journal of Machine Learning Research",
-          "authors": [
-            "Arthur Gretton",
-            "Karsten Michael Borgwardt",
-            "Malte J. Rasch",
-            "Bernhard Schölkopf",
-            "Alexander Johannes Smola"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://discovery.ucl.ac.uk/id/eprint/1378288/1/Gretton_GreBorRasSchetal12%255B1%255D.pdf"
-          },
-          "metrics": {
-            "citedByCount": 8501
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 2256,
-            "previousValue": 1246,
-            "delta": 1010,
-            "growthRate": 0.8106,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 1014,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2119717200",
-          "kind": "paper",
-          "title": "Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning",
-          "summary": "",
-          "url": "https://doi.org/10.1007/bf00992696",
-          "publishedAt": "1992-05-01T00:00:00.000Z",
-          "source": "Machine Learning",
-          "authors": [
-            "Ronald J. Williams"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://link.springer.com/content/pdf/10.1007/BF00992696.pdf"
-          },
-          "metrics": {
-            "citedByCount": 12954
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 2177,
-            "previousValue": 1547,
-            "delta": 630,
-            "growthRate": 0.4072,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 634,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W1966327575",
-          "kind": "paper",
-          "title": "WGCNA: an R package for weighted correlation network analysis",
-          "summary": "BACKGROUND: Correlation networks are increasingly being used in bioinformatics applications. For example, weighted gene co-expression network analysis is a systems biology method for describing the correlation patterns among genes across microarray samples. Weighted correlation network analysis (WGCNA) can be used for finding clusters (modules) of highly correlated genes, for summarizing such clusters using the module eigengene or an intramodular hub gene, for relating modules to one another and to external sample traits (using eigengene network methodology), and for calculating module members",
-          "url": "https://doi.org/10.1186/1471-2105-9-559",
-          "publishedAt": "2008-12-01T00:00:00.000Z",
-          "source": "BMC Bioinformatics",
-          "authors": [
-            "Peter Langfelder",
-            "Steve Horvath"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-9-559"
-          },
-          "metrics": {
-            "citedByCount": 27330
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 4399,
-            "previousValue": 4019,
-            "delta": 380,
-            "growthRate": 0.0946,
-            "available": true
-          },
+          "kind": "research_news",
+          "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
+          "summary": "Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis and suggest that preventing arterial blockages may be especially important for protecting brain health.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
+          "publishedAt": "2026-12-11T02:08:24.000Z",
+          "source": "sciencedaily.com",
+          "sourceUrl": "https://www.sciencedaily.com/rss/mind_brain/neuroscience.xml",
           "relevanceKeywords": [
             "brain"
-          ],
-          "signalScore": 388,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2015159529",
-          "kind": "paper",
-          "title": "scikit-image: image processing in Python",
-          "summary": "scikit-image is an image processing library that implements algorithms and utilities for use in research, education and industry applications. It is released under the liberal Modified BSD open source license, provides a well-documented API in the Python programming language, and is developed by an active, international team of collaborators. In this paper we highlight the advantages of open source to achieve the goals of the scikit-image library, and we showcase several real-world image processing applications that use scikit-image. More information can be found on the project homepage, http:",
-          "url": "https://doi.org/10.7717/peerj.453",
-          "publishedAt": "2014-06-19T00:00:00.000Z",
-          "source": "PeerJ",
-          "authors": [
-            "Stéfan van der Walt",
-            "Johannes L. Schönberger",
-            "Juan Nunez-Iglesias",
-            "François Boulogne",
-            "Joshua Warner"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://doi.org/10.7717/peerj.453"
-          },
-          "metrics": {
-            "citedByCount": 8522
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 1638,
-            "previousValue": 1281,
-            "delta": 357,
-            "growthRate": 0.2787,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 361,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2900756811",
-          "kind": "paper",
-          "title": "Minimal information for studies of extracellular vesicles 2018 (MISEV2018): a position statement of the International Society for Extracellular Vesicles and update of the MISEV2014 guidelines",
-          "summary": "The last decade has seen a sharp increase in the number of scientific publications describing physiological and pathological functions of extracellular vesicles (EVs), a collective term covering various subtypes of cell-released, membranous structures, called exosomes, microvesicles, microparticles, ectosomes, oncosomes, apoptotic bodies, and many other names. However, specific issues arise when working with these entities, whose size and amount often make them difficult to obtain as relatively pure preparations, and to characterize properly. The International Society for Extracellular Vesicle",
-          "url": "https://doi.org/10.1080/20013078.2018.1535750",
-          "publishedAt": "2018-11-23T00:00:00.000Z",
-          "source": "Journal of Extracellular Vesicles",
-          "authors": [
-            "Clotilde Théry",
-            "Kenneth Whitaker Witwer",
-            "Elena Aïkawa",
-            "María José Alcaraz",
-            "Johnathon David Anderson"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://www.tandfonline.com/doi/pdf/10.1080/20013078.2018.1535750?needAccess=true"
-          },
-          "metrics": {
-            "citedByCount": 11944
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 1745,
-            "previousValue": 1399,
-            "delta": 346,
-            "growthRate": 0.2473,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 350,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2104549677",
-          "kind": "paper",
-          "title": "A global reference for human genetic variation",
-          "summary": "The 1000 Genomes Project set out to provide a comprehensive description of common human genetic variation by applying whole-genome sequencing to a diverse set of individuals from multiple populations. Here we report completion of the project, having reconstructed the genomes of 2,504 individuals from 26 populations using a combination of low-coverage whole-genome sequencing, deep exome sequencing, and dense microarray genotyping. We characterized a broad spectrum of genetic variation, in total over 88 million variants (84.7 million single nucleotide polymorphisms (SNPs), 3.6 million short inse",
-          "url": "https://doi.org/10.1038/nature15393",
-          "publishedAt": "2015-09-30T00:00:00.000Z",
-          "source": "Nature",
-          "authors": [
-            "Corresponding authors",
-            "Adam Auton",
-            "Gonçalo Rocha Abecasis",
-            "David Altshuler",
-            "Richard Michael Durbin"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://www.nature.com/articles/nature15393.pdf"
-          },
-          "metrics": {
-            "citedByCount": 19878
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 2515,
-            "previousValue": 2201,
-            "delta": 314,
-            "growthRate": 0.1427,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 318,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W3029661147",
-          "kind": "paper",
-          "title": "The mutational constraint spectrum quantified from variation in 141,456 humans",
-          "summary": "Genetic variants that inactivate protein-coding genes are a powerful source of information about the phenotypic consequences of gene disruption: genes that are crucial for the function of an organism will be depleted of such variants in natural populations, whereas non-essential genes will tolerate their accumulation. However, predicted loss-of-function variants are enriched for annotation errors, and tend to be found at extremely low frequencies, so their analysis requires careful variant annotation and very large sample sizes1. Here we describe the aggregation of 125,748 exomes and 15,708 ge",
-          "url": "https://doi.org/10.1038/s41586-020-2308-7",
-          "publishedAt": "2020-05-27T00:00:00.000Z",
-          "source": "Nature",
-          "authors": [
-            "Konrad J. Karczewski",
-            "Laurent C. Francioli",
-            "Grace Tiao",
-            "Beryl B. Cummings",
-            "Jessica Alföldi"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://www.nature.com/articles/s41586-020-2308-7.pdf"
-          },
-          "metrics": {
-            "citedByCount": 10497
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 1705,
-            "previousValue": 1393,
-            "delta": 312,
-            "growthRate": 0.224,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 316,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2135894974",
-          "kind": "paper",
-          "title": "Nonparametric statistical testing of EEG- and MEG-data",
-          "summary": "",
-          "url": "https://doi.org/10.1016/j.jneumeth.2007.03.024",
-          "publishedAt": "2007-04-11T00:00:00.000Z",
-          "source": "Journal of Neuroscience Methods",
-          "authors": [
-            "Eric Maris",
-            "Robert Oostenveld"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://repository.ubn.ru.nl/bitstream/handle/2066/56430/1/56430.pdf"
-          },
-          "metrics": {
-            "citedByCount": 9464
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 1236,
-            "previousValue": 990,
-            "delta": 246,
-            "growthRate": 0.2485,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neuroscience"
-          ],
-          "signalScore": 258,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2024165284",
-          "kind": "paper",
-          "title": "Tensor Decompositions and Applications",
-          "summary": "This survey provides an overview of higher-order tensor decompositions, their applications, and available software. A tensor is a multidimensional or [Formula: see text]-way array. Decompositions of higher-order tensors (i.e., [Formula: see text]-way arrays with [Formula: see text]) have applications in psychometrics, chemometrics, signal processing, numerical linear algebra, computer vision, numerical analysis, data mining, neuroscience, graph analysis, and elsewhere. Two particular tensor decompositions can be considered to be higher-order extensions of the matrix singular value decompositio",
-          "url": "https://doi.org/10.1137/07070111x",
-          "publishedAt": "2009-08-05T00:00:00.000Z",
-          "source": "SIAM Review",
-          "authors": [
-            "Tamara G. Kolda",
-            "Brett W. Bader"
-          ],
-          "openAccess": {
-            "isOpen": false,
-            "url": ""
-          },
-          "metrics": {
-            "citedByCount": 12666
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 1411,
-            "previousValue": 1199,
-            "delta": 212,
-            "growthRate": 0.1768,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neuroscience"
-          ],
-          "signalScore": 220,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2166073443",
-          "kind": "paper",
-          "title": "FieldTrip: Open Source Software for Advanced Analysis of MEG, EEG, and Invasive Electrophysiological Data",
-          "summary": "This paper describes FieldTrip, an open source software package that we developed for the analysis of MEG, EEG, and other electrophysiological data. The software is implemented as a MATLAB toolbox and includes a complete set of consistent and user-friendly high-level functions that allow experimental neuroscientists to analyze experimental data. It includes algorithms for simple and advanced analysis, such as time-frequency analysis using multitapers, source reconstruction using dipoles, distributed sources and beamformers, connectivity analysis, and nonparametric statistical permutation tests",
-          "url": "https://doi.org/10.1155/2011/156869",
-          "publishedAt": "2010-12-23T00:00:00.000Z",
-          "source": "Computational Intelligence and Neuroscience",
-          "authors": [
-            "Robert Oostenveld",
-            "Pascal Fries",
-            "Eric Maris",
-            "Jan‐Mathijs Schoffelen"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://downloads.hindawi.com/journals/cin/2011/156869.pdf"
-          },
-          "metrics": {
-            "citedByCount": 11469
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 1356,
-            "previousValue": 1224,
-            "delta": 132,
-            "growthRate": 0.1078,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neuroscience"
-          ],
-          "signalScore": 144,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2322480672",
-          "kind": "paper",
-          "title": "The Problem of Pattern and Scale in Ecology: The Robert H. MacArthur Award Lecture",
-          "summary": "It is argued that the problem of pattern and scale is the central problem in ecology, unifying population biology and ecosystems science, and marrying basic and applied ecology. Applied challenges, such as the prediction of the ecological causes and consequences of global climate change, require the interfacing of phenomena that occur on very different scales of space, time, and ecological organization. Furthermore, there is no single natural scale at which ecological phenomena should be studied; systems generally show characteristic variability on a range of spatial, temporal, and organizatio",
-          "url": "https://doi.org/10.2307/1941447",
-          "publishedAt": "1992-12-01T00:00:00.000Z",
-          "source": "Ecology",
-          "authors": [
-            "Simon A. Levin"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.2307/1941447"
-          },
-          "metrics": {
-            "citedByCount": 8496
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 396,
-            "previousValue": 256,
-            "delta": 140,
-            "growthRate": 0.5469,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 144,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2116658855",
-          "kind": "paper",
-          "title": "Dissociable Intrinsic Connectivity Networks for Salience Processing and Executive Control",
-          "summary": "Variations in neural circuitry, inherited or acquired, may underlie important individual differences in thought, feeling, and action patterns. Here, we used task-free connectivity analyses to isolate and characterize two distinct networks typically coactivated during functional MRI tasks. We identified a \"salience network,\" anchored by dorsal anterior cingulate (dACC) and orbital frontoinsular cortices with robust connectivity to subcortical and limbic structures, and an \"executive-control network\" that links dorsolateral frontal and parietal neocortices. These intrinsic connectivity networks ",
-          "url": "https://doi.org/10.1523/jneurosci.5587-06.2007",
-          "publishedAt": "2007-02-28T00:00:00.000Z",
-          "source": "Journal of Neuroscience",
-          "authors": [
-            "William W. Seeley",
-            "Vinod Menon",
-            "Alan F. Schatzberg",
-            "Jennifer Keller",
-            "Gary H. Glover"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://www.jneurosci.org/content/jneuro/27/9/2349.full.pdf"
-          },
-          "metrics": {
-            "citedByCount": 8379
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 674,
-            "previousValue": 586,
-            "delta": 88,
-            "growthRate": 0.1502,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neuroscience",
-            "neural"
-          ],
-          "signalScore": 104,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2031753087",
-          "kind": "paper",
-          "title": "Fractional Brownian Motions, Fractional Noises and Applications",
-          "summary": "Previous article Next article Fractional Brownian Motions, Fractional Noises and ApplicationsBenoit B. Mandelbrot and John W. Van NessBenoit B. Mandelbrot and John W. Van Nesshttps://doi.org/10.1137/1010093PDFBibTexSections ToolsAdd to favoritesExport CitationTrack CitationsEmail SectionsAbout[1] I. Adelman, Long cycles—fact or artifact?, Amer. Economic Rev., 60 (1965), 444–463 Google Scholar[2] William Feller, The asymptotic distribution of the range of sums of independent random variables, Ann. Math. Statistics, 22 (1951), 427–432 MR0042626 0043.34201 CrossrefISIGoogle Scholar[3] I. M. Gel'f",
-          "url": "https://doi.org/10.1137/1010093",
-          "publishedAt": "1968-10-01T00:00:00.000Z",
-          "source": "SIAM Review",
-          "authors": [
-            "Benoît B. Mandelbrot",
-            "John W. Van Ness"
-          ],
-          "openAccess": {
-            "isOpen": false,
-            "url": ""
-          },
-          "metrics": {
-            "citedByCount": 9042
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 511,
-            "previousValue": 428,
-            "delta": 83,
-            "growthRate": 0.1939,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neuroscience",
-            "brain",
-            "neural",
-            "cortex"
-          ],
-          "signalScore": 103,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W1897139626",
-          "kind": "paper",
-          "title": "Estimating the reproducibility of psychological science",
-          "summary": "Reproducibility is a defining feature of science, but the extent to which it characterizes current research is unknown. We conducted replications of 100 experimental and correlational studies published in three psychology journals using high-powered designs and original materials when available. Replication effects were half the magnitude of original effects, representing a substantial decline. Ninety-seven percent of original studies had statistically significant results. Thirty-six percent of replications had statistically significant results; 47% of original effect sizes were in the 95% con",
-          "url": "https://doi.org/10.1126/science.aac4716",
-          "publishedAt": "2015-08-27T00:00:00.000Z",
-          "source": "Science",
-          "authors": [
-            "Open Science Collaboration"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://discovery.dundee.ac.uk/ws/files/7385883/RPP_SCIENCE_2015.pdf"
-          },
-          "metrics": {
-            "citedByCount": 9656
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 809,
-            "previousValue": 738,
-            "delta": 71,
-            "growthRate": 0.0962,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 75,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2004293194",
-          "kind": "paper",
-          "title": "Whole Brain Segmentation: Automated labeling of neuroanatomical structures in the human brain",
-          "summary": "",
-          "url": "https://doi.org/10.1016/s0896-6273(02)00569-x",
-          "publishedAt": "2002-01-01T00:00:00.000Z",
-          "source": "Neuron",
-          "authors": [
-            "Bruce R. Fischl",
-            "David H. Salat",
-            "Evelina Busa",
-            "Marilyn Albert",
-            "Megan Dieterich"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://www.cell.com/article/S089662730200569X/pdf"
-          },
-          "metrics": {
-            "citedByCount": 9658
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 698,
-            "previousValue": 644,
-            "delta": 54,
-            "growthRate": 0.0839,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "brain"
-          ],
-          "signalScore": 62,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2259938310",
-          "kind": "paper",
-          "title": "An integrated encyclopedia of DNA elements in the human genome",
-          "summary": "The human genome encodes the blueprint of life, but the function of the vast majority of its nearly three billion bases is unknown. The Encyclopedia of DNA Elements (ENCODE) project has systematically mapped regions of transcription, transcription factor association, chromatin structure and histone modification. These data enabled us to assign biochemical functions for 80% of the genome, in particular outside of the well-studied protein-coding regions. Many discovered candidate regulatory elements are physically associated with one another and with expressed genes, providing new insights into ",
-          "url": "https://doi.org/10.1038/nature11247",
-          "publishedAt": "2012-09-01T00:00:00.000Z",
-          "source": "Nature",
-          "authors": [
-            "Ian Dunham",
-            "Ewan Birney",
-            "Javier Herrero",
-            "Steven P. Wilder",
-            "Damian Keefe"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://www.nature.com/articles/nature11247.pdf"
-          },
-          "metrics": {
-            "citedByCount": 19179
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 1253,
-            "previousValue": 1198,
-            "delta": 55,
-            "growthRate": 0.0459,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 59,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2977883299",
-          "kind": "paper",
-          "title": "FSL",
-          "summary": "",
-          "url": "https://doi.org/10.1016/j.neuroimage.2011.09.015",
-          "publishedAt": "2011-09-16T00:00:00.000Z",
-          "source": "NeuroImage",
-          "authors": [
-            "Mark Jenkinson",
-            "Christian F. Beckmann",
-            "Timothy E.J. Behrens",
-            "Mark W. Woolrich",
-            "Stephen M. Smith"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://www.sciencedirect.com/science/article/pii/S1053811911010603"
-          },
-          "metrics": {
-            "citedByCount": 13014
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 1553,
-            "previousValue": 1498,
-            "delta": 55,
-            "growthRate": 0.0367,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 59,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2125001590",
-          "kind": "paper",
-          "title": "Mixed-effects modeling with crossed random effects for subjects and items",
-          "summary": "",
-          "url": "https://doi.org/10.1016/j.jml.2007.12.005",
-          "publishedAt": "2008-03-04T00:00:00.000Z",
-          "source": "Journal of Memory and Language",
-          "authors": [
-            "R. Harald Baayen",
-            "Douglas J. Davidson",
-            "Douglas M. Bates"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://pure.mpg.de/pubman/item/item_60973_2/component/file_60974/Baayen_2008_mixed.pdf"
-          },
-          "metrics": {
-            "citedByCount": 9938
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 680,
-            "previousValue": 637,
-            "delta": 43,
-            "growthRate": 0.0675,
-            "available": true
-          },
-          "relevanceKeywords": [],
-          "signalScore": 47,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W2058046532",
-          "kind": "paper",
-          "title": "Automated Anatomical Labeling of Activations in SPM Using a Macroscopic Anatomical Parcellation of the MNI MRI Single-Subject Brain",
-          "summary": "",
-          "url": "https://doi.org/10.1006/nimg.2001.0978",
-          "publishedAt": "2002-01-01T00:00:00.000Z",
-          "source": "NeuroImage",
-          "authors": [
-            "Nathalie Tzourio‐Mazoyer",
-            "Brigitte Landeau",
-            "Dimitri Papathanassiou",
-            "Fabrice Crivello",
-            "Olivier Etard"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://normandie-univ.hal.science/hal-05462925/document"
-          },
-          "metrics": {
-            "citedByCount": 17610
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 1058,
-            "previousValue": 1028,
-            "delta": 30,
-            "growthRate": 0.0292,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "brain"
-          ],
-          "signalScore": 38,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W4408874428",
-          "kind": "paper",
-          "title": "Quantifying brain-wide cerebrospinal fluid flow dynamics using slow-flow-sensitized phase-contrast MRI",
-          "summary": "Cerebrospinal fluid (CSF) flow is a key component of the brain’s waste clearance system. However, our understanding of CSF flow in the human brain is limited due to a lack of non-invasive tools for measuring slow flow. Here, we propose a CSF flowmetry technique using phase-contrast Magnetic Resonance Imaging (MRI) combined with a slow-flow-sensitized echo planar imaging (EPI) acquisition. It achieves high sensitivity in measuring slow CSF flow (e.g., 100 μm/s) compared to conventional phase-contrast MRI, and demonstrates the feasibility of quantitative measurement of the slow-flow velocity and",
-          "url": "https://doi.org/10.1162/imag.a.1487",
-          "publishedAt": "2026-12-10T00:00:00.000Z",
-          "source": "Imaging Neuroscience",
-          "authors": [
-            "Zijing Dong",
-            "Fuyixue Wang",
-            "Amelia Strom",
-            "Korbinian Eckstein",
-            "Beata Bachrátá"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://doi.org/10.1162/imag.a.1487"
-          },
-          "metrics": {
-            "citedByCount": 14
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 13,
-            "previousValue": 1,
-            "delta": 12,
-            "growthRate": 12,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neuroscience",
-            "brain"
-          ],
-          "signalScore": 28,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W7213400970",
-          "kind": "paper",
-          "title": "Latent kinetic Ising models of neural spike trains",
-          "summary": "Inferring directed effective interactions from neuronal spike trains is a central inverse problem in statistical physics and computational neuroscience. Kinetic Ising models provide a tractable framework for this task, but their application to neural data typically requires binning spike trains into binary activity variables, discarding within-bin timing and potentially conflating collective network dynamics with single-neuron history effects. We introduce SpiKIsing, a latent-variable model that separates these two levels of description. A discrete-time asymmetric kinetic Ising model describes",
-          "url": "https://doi.org/10.1088/1751-8121/aecd4f",
-          "publishedAt": "2026-12-10T00:00:00.000Z",
-          "source": "Journal of Physics A Mathematical and Theoretical",
-          "authors": [
-            "Davide Ghio",
-            "David Saad"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://doi.org/10.1088/1751-8121/aecd4f"
-          },
-          "metrics": {
-            "citedByCount": 0
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 0,
-            "previousValue": 0,
-            "delta": 0,
-            "growthRate": 0,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neuroscience",
-            "computational neuroscience",
-            "neural"
           ],
           "signalScore": 24,
           "access": {
@@ -1117,91 +49,17 @@
           }
         },
         {
-          "id": "https://openalex.org/W4401364655",
-          "kind": "paper",
-          "title": "A Bayesian model-selection approach for determining the number of spectral peaks in neural power spectra",
-          "summary": "Neurophysiological brain activity comprises rhythmic (periodic) and arrhythmic (aperiodic) signal elements, which are increasingly studied in relation to behavioral traits and clinical symptoms. Current methods for spectral parameterization of neural recordings rely on user-dependent parameter selection, which includes selecting the correct maximum number of spectral peaks to fit to the spectrum. This challenges the replicability and robustness of findings. Here, we introduce a data-driven model-selection procedure for determining the appropriate number of oscillatory peaks to fit to neural po",
-          "url": "https://doi.org/10.1162/imag.a.1491",
-          "publishedAt": "2026-12-09T00:00:00.000Z",
-          "source": "Imaging Neuroscience",
-          "authors": [
-            "Luc Edward Wilson",
-            "Jason da Silva Castanheira",
-            "Benjamin Lévesque Kinder",
-            "Sylvain Baillet"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://doi.org/10.1162/imag.a.1491"
-          },
-          "metrics": {
-            "citedByCount": 7
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 1,
-            "previousValue": 5,
-            "delta": -4,
-            "growthRate": -0.8,
-            "available": true
-          },
+          "kind": "research_news",
+          "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
+          "summary": "Preparing a home-cooked meal at least once a week was linked to a roughly 25% lower risk of dementia, with the reduction reaching 67% among older adults with limited cooking skills. The findings suggest that the everyday mental and physical challenges of cooking could offer powerful benefits for the aging brain.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
+          "publishedAt": "2026-12-11T00:59:55.000Z",
+          "source": "sciencedaily.com",
+          "sourceUrl": "https://www.sciencedaily.com/rss/mind_brain/neuroscience.xml",
           "relevanceKeywords": [
-            "neuroscience",
-            "brain",
-            "neural"
-          ],
-          "signalScore": 20,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W4408337735",
-          "kind": "paper",
-          "title": "Local and distributed information coding in the ventral stream",
-          "summary": "Neuroscience is replete with evidence that cognitive representations are distributed across many cortical regions. Yet, the scale and content of such distributed processing are unclear. Do findings of widespread information coding suggest a large-scale “forest” of regions interacting to represent information or instead imply a multitude of small-scale “trees,” processing information as independent units? To investigate this distinction, we used visual and semantic representational analysis of fMRI data from 60 participants viewing everyday objects in multiple task contexts, and we examined the",
-          "url": "https://doi.org/10.1162/imag.a.1488",
-          "publishedAt": "2026-12-10T00:00:00.000Z",
-          "source": "Imaging Neuroscience",
-          "authors": [
-            "Paul C. Bogdan",
-            "Cortney M. Howard",
-            "Kirsten D Gillette",
-            "Roberto Eduardo Luis Cabeza",
-            "Simon W. Davis"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://doi.org/10.1162/imag.a.1488"
-          },
-          "metrics": {
-            "citedByCount": 1
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 1,
-            "previousValue": 0,
-            "delta": 1,
-            "growthRate": 1,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neuroscience",
             "brain"
           ],
-          "signalScore": 17,
+          "signalScore": 24,
           "access": {
             "metric": "access_views",
             "currentYear": 2026,
@@ -1214,206 +72,6 @@
             "reason": "access metrics not configured"
           }
         },
-        {
-          "id": "https://openalex.org/W4411322530",
-          "kind": "paper",
-          "title": "Overnight circuit remodeling enables the onset of caregiving in juveniles",
-          "summary": "Dedicated neural circuits control social behaviors, yet when and how these circuits become functional during development remains poorly understood. Here we show that the capacity for alloparental caregiving emerges in juvenile mice of both sexes between postnatal days (P) 14 and 15, independently of prior pup exposure. This coincides with the onset of pup-induced activity in galanin-expressing medial preoptic area (MPOA Gal) neurons, a population essential for parental behavior in adulthood. Chemogenetic silencing of MPOA Gal neurons abolishes juvenile caregiving. Circuit analyses reveal rapid",
-          "url": "https://doi.org/10.1038/s41593-026-02522-7",
-          "publishedAt": "2026-12-10T00:00:00.000Z",
-          "source": "Nature Neuroscience",
-          "authors": [
-            "Bradley B. Jamieson",
-            "Maxwell Xiangheng Chen",
-            "Lina S H El Rasheed",
-            "Phoebe M. Claxton",
-            "Swang Liang"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://www.nature.com/articles/s41593-026-02522-7.pdf"
-          },
-          "metrics": {
-            "citedByCount": 3
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 2,
-            "previousValue": 1,
-            "delta": 1,
-            "growthRate": 1,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neuroscience",
-            "neural"
-          ],
-          "signalScore": 17,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W7250094163",
-          "kind": "paper",
-          "title": "What questions are funded? A portfolio analysis of youth mental health research funded in Aotearoa New Zealand 2010–2023",
-          "summary": "aim: We aimed to describe and analyse research funding allocated to proposals addressing youth mental health and substance harm in Aotearoa New Zealand between 2010 and 2023. method: We were guided by advisory groups of young people and integrated youth primary care providers and used data from all six researcher funders of youth mental health research in New Zealand who could make the required data available. We analysed titles and abstracts of successful grants against predefined criteria, which yielded 58 eligible funded proposals. Abstracts were coded and analysed using the taxonomy and ei",
-          "url": "https://doi.org/10.26635/6965.7505",
-          "publishedAt": "2026-12-11T00:00:00.000Z",
-          "source": "New Zealand Medical Journal",
-          "authors": [
-            "Kaaren R Mathias",
-            "Lisabet Morgan",
-            "Emily Cavana",
-            "Ruth Cunningham"
-          ],
-          "openAccess": {
-            "isOpen": false,
-            "url": ""
-          },
-          "metrics": {
-            "citedByCount": 0
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 0,
-            "previousValue": 0,
-            "delta": 0,
-            "growthRate": 0,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neuroscience",
-            "mental health"
-          ],
-          "signalScore": 16,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W4409278133",
-          "kind": "paper",
-          "title": "Scalp EEG predicts intracranial brain activity in humans",
-          "summary": "Inferring deep brain activity from noninvasive recordings remains a fundamental challenge in neuroscience. Here, we analyzed concurrent scalp electroencephalography (EEG) and intracranial recordings from 1918 stereoEEG contacts across 20 patients with drug-resistant epilepsy to establish predictive relationships between surface and deep brain signals. Using regularized and cross-validated linear regression within subjects, we demonstrate that scalp recordings predict spontaneous intracranial activity, with accuracy varying, sometimes substantially, by region, depth, and frequency. Low-frequenc",
-          "url": "https://doi.org/10.1038/s41467-026-80628-z",
-          "publishedAt": "2026-12-10T00:00:00.000Z",
-          "source": "Nature Communications",
-          "authors": [
-            "Ajay K. Subramanian",
-            "Austin Talbot",
-            "Sara Parmigiani",
-            "Ethan A. Solomon",
-            "Christopher C. Cline"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://doi.org/10.1038/s41467-026-80628-z"
-          },
-          "metrics": {
-            "citedByCount": 7
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 3,
-            "previousValue": 4,
-            "delta": -1,
-            "growthRate": -0.25,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neuroscience",
-            "brain"
-          ],
-          "signalScore": 16,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "https://openalex.org/W4417300255",
-          "kind": "paper",
-          "title": "Spectral density of correlated random matrices and nonmonotonic stability in heteroassociative memory networks",
-          "summary": "Random matrix theory, which characterizes the spectrum distribution of infinitely large matrices, plays a central role in theories across diverse fields, including high-dimensional data analysis, ecology, neuroscience, and machine learning. Among its celebrated achievements, the Marchenko–Pastur law and the elliptic law have served as key results for numerous applications. However, the relationship between these two laws remains elusive, and the existence of a universal framework unifying them is unclear. Inspired by a neural network model, we establish a universal matrix ensemble that unifies",
-          "url": "https://doi.org/10.1103/9ptl-l7x2",
-          "publishedAt": "2026-12-10T00:00:00.000Z",
-          "source": "Physical review. E",
-          "authors": [
-            "Arata Tomoto",
-            "Jun-nosuke Teramae"
-          ],
-          "openAccess": {
-            "isOpen": true,
-            "url": "https://arxiv.org/pdf/2505.11948"
-          },
-          "metrics": {
-            "citedByCount": 0
-          },
-          "trend": {
-            "metric": "citations_by_year",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": 0,
-            "previousValue": 0,
-            "delta": 0,
-            "growthRate": 0,
-            "available": true
-          },
-          "relevanceKeywords": [
-            "neuroscience",
-            "neural"
-          ],
-          "signalScore": 16,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        }
-      ]
-    },
-    {
-      "section": "news",
-      "title": "Research News",
-      "description": "Brain and neuroscience related research news from configured RSS feeds.",
-      "sourceCount": 4,
-      "items": [
         {
           "kind": "research_news",
           "title": "The secret to better brain stimulation may be all in the timing",
@@ -1516,54 +174,6 @@
           "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
           "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
           "publishedAt": "2026-12-08T12:30:59.000Z",
-          "source": "sciencedaily.com",
-          "sourceUrl": "https://www.sciencedaily.com/rss/mind_brain/neuroscience.xml",
-          "relevanceKeywords": [
-            "brain"
-          ],
-          "signalScore": 24,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "kind": "research_news",
-          "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
-          "summary": "A short workout may be just as effective as a 90-minute nap at protecting memory after a sleepless night. Researchers found that both strategies improved memory performance by about 22%, despite working in remarkably different ways in the brain.",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
-          "publishedAt": "2026-12-06T04:19:35.000Z",
-          "source": "sciencedaily.com",
-          "sourceUrl": "https://www.sciencedaily.com/rss/mind_brain/neuroscience.xml",
-          "relevanceKeywords": [
-            "brain"
-          ],
-          "signalScore": 24,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "kind": "research_news",
-          "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
-          "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
-          "publishedAt": "2026-12-04T16:48:15.000Z",
           "source": "sciencedaily.com",
           "sourceUrl": "https://www.sciencedaily.com/rss/mind_brain/neuroscience.xml",
           "relevanceKeywords": [
@@ -1695,6 +305,54 @@
             "neural"
           ],
           "signalScore": 20,
+          "access": {
+            "metric": "access_views",
+            "currentYear": 2026,
+            "previousYear": 2025,
+            "currentValue": null,
+            "previousValue": null,
+            "delta": null,
+            "growthRate": null,
+            "available": false,
+            "reason": "access metrics not configured"
+          }
+        },
+        {
+          "kind": "research_news",
+          "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
+          "summary": "A short workout may be just as effective as a 90-minute nap at protecting memory after a sleepless night. Researchers found that both strategies improved memory performance by about 22%, despite working in remarkably different ways in the brain.",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+          "publishedAt": "2026-12-06T04:19:35.000Z",
+          "source": "sciencedaily.com",
+          "sourceUrl": "https://www.sciencedaily.com/rss/mind_brain/neuroscience.xml",
+          "relevanceKeywords": [
+            "brain"
+          ],
+          "signalScore": 16,
+          "access": {
+            "metric": "access_views",
+            "currentYear": 2026,
+            "previousYear": 2025,
+            "currentValue": null,
+            "previousValue": null,
+            "delta": null,
+            "growthRate": null,
+            "available": false,
+            "reason": "access metrics not configured"
+          }
+        },
+        {
+          "kind": "research_news",
+          "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+          "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+          "publishedAt": "2026-12-04T16:48:15.000Z",
+          "source": "sciencedaily.com",
+          "sourceUrl": "https://www.sciencedaily.com/rss/mind_brain/neuroscience.xml",
+          "relevanceKeywords": [
+            "brain"
+          ],
+          "signalScore": 16,
           "access": {
             "metric": "access_views",
             "currentYear": 2026,
@@ -2090,54 +748,6 @@
             "available": false,
             "reason": "access metrics not configured"
           }
-        },
-        {
-          "kind": "research_news",
-          "title": "Scientists discover a surprising link between weak bones and faster brain aging",
-          "summary": "Weakening bones may reveal more about brain health than scientists previously realized, with new research linking lower spinal bone density to faster cognitive decline and accelerated changes in the brain's white matter. The surprising connection suggests that routine medical scans could help uncover hidden warning signs of brain aging and identify people at increased risk of dementia.",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261121221132.htm",
-          "publishedAt": "2026-11-23T00:45:42.000Z",
-          "source": "sciencedaily.com",
-          "sourceUrl": "https://www.sciencedaily.com/rss/mind_brain/neuroscience.xml",
-          "relevanceKeywords": [
-            "brain"
-          ],
-          "signalScore": 16,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "kind": "research_news",
-          "title": "Alzheimer’s breakthrough exposes a hidden flaw in the brain’s cleanup system",
-          "summary": "Scientists have identified a gene that helps the brain’s immune cells contain harmful plaques linked to Alzheimer’s, potentially revealing a new way to fight the disease. When the gene malfunctioned in mice, toxic buildup accelerated and cognitive abilities declined, raising hopes that restoring its function could help protect the brain.",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261120075600.htm",
-          "publishedAt": "2026-11-22T03:00:27.000Z",
-          "source": "sciencedaily.com",
-          "sourceUrl": "https://www.sciencedaily.com/rss/mind_brain/neuroscience.xml",
-          "relevanceKeywords": [
-            "brain"
-          ],
-          "signalScore": 16,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
         }
       ]
     },
@@ -2147,35 +757,6 @@
       "description": "Neurotechnology and brain-related startup signals from configured feeds and Hacker News public search.",
       "sourceCount": 7,
       "items": [
-        {
-          "id": "50675831",
-          "kind": "startup_hn_signal",
-          "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-          "summary": "Matched Hacker News query: BCI startup",
-          "url": "https://fleetlayer.ai/",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50675831",
-          "publishedAt": "2026-11-28T08:37:09.000Z",
-          "source": "Hacker News",
-          "relevanceKeywords": [
-            "BCI startup"
-          ],
-          "metrics": {
-            "points": 36,
-            "comments": 35
-          },
-          "signalScore": 73,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
         {
           "id": "50746858",
           "kind": "startup_hn_signal",
@@ -2224,66 +805,6 @@
             "comments": 0
           },
           "signalScore": 42,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "50781712",
-          "kind": "startup_hn_signal",
-          "title": "Bio-Drones? Russian Startup Wants to Control Pigeons with Neural Interfaces",
-          "summary": "Matched Hacker News query: neural interface",
-          "url": "https://www.pcmag.com/news/bio-drones-russian-startup-wants-to-control-pigeons-with-neural-interfaces",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50781712",
-          "publishedAt": "2026-12-06T07:15:26.000Z",
-          "source": "Hacker News",
-          "relevanceKeywords": [
-            "neural interface",
-            "neural",
-            "neural interface"
-          ],
-          "metrics": {
-            "points": 2,
-            "comments": 1
-          },
-          "signalScore": 42,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "50690208",
-          "kind": "startup_hn_signal",
-          "title": "Ask HN: Android takes 14GB on my phone. Why does it not include a manual?",
-          "summary": "Matched Hacker News query: neurotech",
-          "url": "https://news.ycombinator.com/item?id=50690208",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50690208",
-          "publishedAt": "2026-11-29T17:42:30.000Z",
-          "source": "Hacker News",
-          "relevanceKeywords": [
-            "neurotech"
-          ],
-          "metrics": {
-            "points": 20,
-            "comments": 9
-          },
-          "signalScore": 39,
           "access": {
             "metric": "access_views",
             "currentYear": 2026,
@@ -2359,6 +880,37 @@
           }
         },
         {
+          "id": "50781712",
+          "kind": "startup_hn_signal",
+          "title": "Bio-Drones? Russian Startup Wants to Control Pigeons with Neural Interfaces",
+          "summary": "Matched Hacker News query: neural interface",
+          "url": "https://www.pcmag.com/news/bio-drones-russian-startup-wants-to-control-pigeons-with-neural-interfaces",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50781712",
+          "publishedAt": "2026-12-06T07:15:26.000Z",
+          "source": "Hacker News",
+          "relevanceKeywords": [
+            "neural interface",
+            "neural",
+            "neural interface"
+          ],
+          "metrics": {
+            "points": 2,
+            "comments": 1
+          },
+          "signalScore": 34,
+          "access": {
+            "metric": "access_views",
+            "currentYear": 2026,
+            "previousYear": 2025,
+            "currentValue": null,
+            "previousValue": null,
+            "delta": null,
+            "growthRate": null,
+            "available": false,
+            "reason": "access metrics not configured"
+          }
+        },
+        {
           "id": "50589555",
           "kind": "startup_hn_signal",
           "title": "Playing GTA VI with a brain computer interface",
@@ -2421,35 +973,6 @@
           }
         },
         {
-          "id": "50840100",
-          "kind": "startup_hn_signal",
-          "title": "Ask HN: Security Nightmares have anyone else eyeing a barely online infra",
-          "summary": "Matched Hacker News query: BCI startup",
-          "url": "https://news.ycombinator.com/item?id=50840100",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50840100",
-          "publishedAt": "2026-12-10T16:07:21.000Z",
-          "source": "Hacker News",
-          "relevanceKeywords": [
-            "BCI startup"
-          ],
-          "metrics": {
-            "points": 1,
-            "comments": 1
-          },
-          "signalScore": 29.5,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
           "id": "50843203",
           "kind": "startup_hn_signal",
           "title": "Show HN: Simulate GitLab pipeline creation and job processing",
@@ -2479,53 +1002,22 @@
           }
         },
         {
-          "id": "50837386",
+          "id": "50795965",
           "kind": "startup_hn_signal",
-          "title": "Show HN: Hands-free PDF and ePub reader with AirPods on iOS",
-          "summary": "Matched Hacker News query: BCI startup",
-          "url": "https://apps.apple.com/us/app/scrollpods-read-with-airpods/id6833418212",
-          "discussionUrl": "https://news.ycombinator.com/item?id=50837386",
-          "publishedAt": "2026-12-10T12:39:26.000Z",
+          "title": "Computing Machinery And Intelligence By A. M. Turing [pdf]",
+          "summary": "Matched Hacker News query: neurotech",
+          "url": "https://courses.cs.umbc.edu/471/papers/turing.pdf",
+          "discussionUrl": "https://news.ycombinator.com/item?id=50795965",
+          "publishedAt": "2026-12-07T14:56:42.000Z",
           "source": "Hacker News",
           "relevanceKeywords": [
-            "BCI startup"
+            "neurotech"
           ],
           "metrics": {
-            "points": 1,
+            "points": 2,
             "comments": 0
           },
-          "signalScore": 28.5,
-          "access": {
-            "metric": "access_views",
-            "currentYear": 2026,
-            "previousYear": 2025,
-            "currentValue": null,
-            "previousValue": null,
-            "delta": null,
-            "growthRate": null,
-            "available": false,
-            "reason": "access metrics not configured"
-          }
-        },
-        {
-          "id": "49688047",
-          "kind": "startup_hn_signal",
-          "title": "Hitting a NERVE with attacks on AI-powered brain-computer interfaces",
-          "summary": "Matched Hacker News query: brain-computer interface",
-          "url": "https://anil.recoil.org/notes/nerve-attacks",
-          "discussionUrl": "https://news.ycombinator.com/item?id=49688047",
-          "publishedAt": "2026-09-13T19:59:52.000Z",
-          "source": "Hacker News",
-          "relevanceKeywords": [
-            "brain-computer interface",
-            "brain",
-            "brain-computer interface"
-          ],
-          "metrics": {
-            "points": 3,
-            "comments": 1
-          },
-          "signalScore": 28.5,
+          "signalScore": 29,
           "access": {
             "metric": "access_views",
             "currentYear": 2026,
@@ -2843,6 +1335,37 @@
           }
         },
         {
+          "id": "49688047",
+          "kind": "startup_hn_signal",
+          "title": "Hitting a NERVE with attacks on AI-powered brain-computer interfaces",
+          "summary": "Matched Hacker News query: brain-computer interface",
+          "url": "https://anil.recoil.org/notes/nerve-attacks",
+          "discussionUrl": "https://news.ycombinator.com/item?id=49688047",
+          "publishedAt": "2026-09-13T19:59:52.000Z",
+          "source": "Hacker News",
+          "relevanceKeywords": [
+            "brain-computer interface",
+            "brain",
+            "brain-computer interface"
+          ],
+          "metrics": {
+            "points": 3,
+            "comments": 1
+          },
+          "signalScore": 23.5,
+          "access": {
+            "metric": "access_views",
+            "currentYear": 2026,
+            "previousYear": 2025,
+            "currentValue": null,
+            "previousValue": null,
+            "delta": null,
+            "growthRate": null,
+            "available": false,
+            "reason": "access metrics not configured"
+          }
+        },
+        {
           "id": "49128617",
           "kind": "startup_hn_signal",
           "title": "Show HN: Baduz – Action Adventure Game Maker",
@@ -2859,6 +1382,35 @@
           "metrics": {
             "points": 1,
             "comments": 2
+          },
+          "signalScore": 23.5,
+          "access": {
+            "metric": "access_views",
+            "currentYear": 2026,
+            "previousYear": 2025,
+            "currentValue": null,
+            "previousValue": null,
+            "delta": null,
+            "growthRate": null,
+            "available": false,
+            "reason": "access metrics not configured"
+          }
+        },
+        {
+          "id": "48929304",
+          "kind": "startup_hn_signal",
+          "title": "Ask HN: Is anyone else feeling bad about Reddit's mechanisms",
+          "summary": "Matched Hacker News query: neurotech",
+          "url": "https://news.ycombinator.com/item?id=48929304",
+          "discussionUrl": "https://news.ycombinator.com/item?id=48929304",
+          "publishedAt": "2026-07-16T01:12:35.000Z",
+          "source": "Hacker News",
+          "relevanceKeywords": [
+            "neurotech"
+          ],
+          "metrics": {
+            "points": 3,
+            "comments": 13
           },
           "signalScore": 23.5,
           "access": {
@@ -3056,6 +1608,68 @@
             "available": false,
             "reason": "access metrics not configured"
           }
+        },
+        {
+          "id": "48605745",
+          "kind": "startup_hn_signal",
+          "title": "Brain-computer interface enables independent communication for man with ALS",
+          "summary": "Matched Hacker News query: brain-computer interface",
+          "url": "https://health.ucdavis.edu/news/headlines/brain-computer-interface-enables-independent-accurate-communication-for-man-living-with-als/2026/06",
+          "discussionUrl": "https://news.ycombinator.com/item?id=48605745",
+          "publishedAt": "2026-06-20T02:23:33.000Z",
+          "source": "Hacker News",
+          "relevanceKeywords": [
+            "brain-computer interface",
+            "brain",
+            "brain-computer interface"
+          ],
+          "metrics": {
+            "points": 3,
+            "comments": 0
+          },
+          "signalScore": 22.5,
+          "access": {
+            "metric": "access_views",
+            "currentYear": 2026,
+            "previousYear": 2025,
+            "currentValue": null,
+            "previousValue": null,
+            "delta": null,
+            "growthRate": null,
+            "available": false,
+            "reason": "access metrics not configured"
+          }
+        },
+        {
+          "id": "47846089",
+          "kind": "startup_hn_signal",
+          "title": "The first neural interface that transforms your thoughts into text",
+          "summary": "Matched Hacker News query: neural interface",
+          "url": "https://sabi.com/",
+          "discussionUrl": "https://news.ycombinator.com/item?id=47846089",
+          "publishedAt": "2026-04-21T08:24:38.000Z",
+          "source": "Hacker News",
+          "relevanceKeywords": [
+            "neural interface",
+            "neural",
+            "neural interface"
+          ],
+          "metrics": {
+            "points": 3,
+            "comments": 0
+          },
+          "signalScore": 22.5,
+          "access": {
+            "metric": "access_views",
+            "currentYear": 2026,
+            "previousYear": 2025,
+            "currentValue": null,
+            "previousValue": null,
+            "delta": null,
+            "growthRate": null,
+            "available": false,
+            "reason": "access metrics not configured"
+          }
         }
       ]
     },
@@ -3069,1183 +1683,6 @@
   ],
   "rankings": {
     "growingAccessItems": [],
-    "growingCitationPapers": [
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W4309674289",
-        "kind": "paper",
-        "title": "Survey of Hallucination in Natural Language Generation",
-        "summary": "Natural Language Generation (NLG) has improved exponentially in recent years thanks to the development of sequence-to-sequence deep learning technologies such as Transformer-based language models. This advancement has led to more fluent and coherent NLG, leading to improved development in downstream tasks such as abstractive summarization, dialogue generation, and data-to-text generation. However, it is also apparent that deep learning based generation is prone to hallucinate unintended text, which degrades the system performance and fails to meet user expectations in many real-world scenarios",
-        "url": "https://doi.org/10.1145/3571730",
-        "publishedAt": "2023-03-03T00:00:00.000Z",
-        "source": "ACM Computing Surveys",
-        "authors": [
-          "Ziwei Ji",
-          "Nayeon Lee",
-          "Rita Frieske",
-          "Tiezheng Yu",
-          "Dan Su"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://arxiv.org/pdf/2202.03629"
-        },
-        "metrics": {
-          "citedByCount": 12352
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 6696,
-          "previousValue": 2996,
-          "delta": 3700,
-          "growthRate": 1.235,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 3704,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W4239510810",
-        "kind": "paper",
-        "title": "Support-Vector Networks",
-        "summary": "",
-        "url": "https://doi.org/10.1007/bf00994018",
-        "publishedAt": "1995-09-01T00:00:00.000Z",
-        "source": "Machine Learning",
-        "authors": [
-          "Corinna Cortes",
-          "Vladimir N. Vapnik"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://link.springer.com/content/pdf/10.1007/BF00994018.pdf"
-        },
-        "metrics": {
-          "citedByCount": 75358
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 9299,
-          "previousValue": 7234,
-          "delta": 2065,
-          "growthRate": 0.2855,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 2069,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2560647685",
-        "kind": "paper",
-        "title": "Overcoming catastrophic forgetting in neural networks",
-        "summary": "The ability to learn tasks in a sequential fashion is crucial to the development of artificial intelligence. Until now neural networks have not been capable of this and it has been widely thought that catastrophic forgetting is an inevitable feature of connectionist models. We show that it is possible to overcome this limitation and train networks that can maintain expertise on tasks that they have not experienced for a long time. Our approach remembers old tasks by selectively slowing down learning on the weights important for those tasks. We demonstrate our approach is scalable and effective",
-        "url": "https://doi.org/10.1073/pnas.1611835114",
-        "publishedAt": "2017-03-14T00:00:00.000Z",
-        "source": "Proceedings of the National Academy of Sciences",
-        "authors": [
-          "James Kirkpatrick",
-          "Razvan Pascanu",
-          "Neil C. Rabinowitz",
-          "Joel Veness",
-          "Guillaume Desjardins"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5380101/"
-        },
-        "metrics": {
-          "citedByCount": 13581
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 4152,
-          "previousValue": 2638,
-          "delta": 1514,
-          "growthRate": 0.5739,
-          "available": true
-        },
-        "relevanceKeywords": [
-          "neural"
-        ],
-        "signalScore": 1522,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2212660284",
-        "kind": "paper",
-        "title": "A kernel two-sample test",
-        "summary": "We propose a framework for analyzing and comparing distributions, which we use to construct statistical tests to determine if two samples are drawn from different distributions. Our test statistic is the largest difference in expectations over functions in the unit ball of a reproducing kernel Hilbert space (RKHS), and is called the maximum mean discrepancy (MMD). We present two distribution-free tests based on large deviation bounds for the MMD, and a third test based on the asymptotic distribution of this statistic. The MMD can be computed in quadratic time, although efficient linear time ap",
-        "url": "http://is.tuebingen.mpg.de/fileadmin/user_upload/files/publications/2012/gretton12a.pdf",
-        "publishedAt": "2012-03-01T00:00:00.000Z",
-        "source": "Journal of Machine Learning Research",
-        "authors": [
-          "Arthur Gretton",
-          "Karsten Michael Borgwardt",
-          "Malte J. Rasch",
-          "Bernhard Schölkopf",
-          "Alexander Johannes Smola"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://discovery.ucl.ac.uk/id/eprint/1378288/1/Gretton_GreBorRasSchetal12%255B1%255D.pdf"
-        },
-        "metrics": {
-          "citedByCount": 8501
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 2256,
-          "previousValue": 1246,
-          "delta": 1010,
-          "growthRate": 0.8106,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 1014,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2119717200",
-        "kind": "paper",
-        "title": "Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning",
-        "summary": "",
-        "url": "https://doi.org/10.1007/bf00992696",
-        "publishedAt": "1992-05-01T00:00:00.000Z",
-        "source": "Machine Learning",
-        "authors": [
-          "Ronald J. Williams"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://link.springer.com/content/pdf/10.1007/BF00992696.pdf"
-        },
-        "metrics": {
-          "citedByCount": 12954
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 2177,
-          "previousValue": 1547,
-          "delta": 630,
-          "growthRate": 0.4072,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 634,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W1966327575",
-        "kind": "paper",
-        "title": "WGCNA: an R package for weighted correlation network analysis",
-        "summary": "BACKGROUND: Correlation networks are increasingly being used in bioinformatics applications. For example, weighted gene co-expression network analysis is a systems biology method for describing the correlation patterns among genes across microarray samples. Weighted correlation network analysis (WGCNA) can be used for finding clusters (modules) of highly correlated genes, for summarizing such clusters using the module eigengene or an intramodular hub gene, for relating modules to one another and to external sample traits (using eigengene network methodology), and for calculating module members",
-        "url": "https://doi.org/10.1186/1471-2105-9-559",
-        "publishedAt": "2008-12-01T00:00:00.000Z",
-        "source": "BMC Bioinformatics",
-        "authors": [
-          "Peter Langfelder",
-          "Steve Horvath"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-9-559"
-        },
-        "metrics": {
-          "citedByCount": 27330
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 4399,
-          "previousValue": 4019,
-          "delta": 380,
-          "growthRate": 0.0946,
-          "available": true
-        },
-        "relevanceKeywords": [
-          "brain"
-        ],
-        "signalScore": 388,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2015159529",
-        "kind": "paper",
-        "title": "scikit-image: image processing in Python",
-        "summary": "scikit-image is an image processing library that implements algorithms and utilities for use in research, education and industry applications. It is released under the liberal Modified BSD open source license, provides a well-documented API in the Python programming language, and is developed by an active, international team of collaborators. In this paper we highlight the advantages of open source to achieve the goals of the scikit-image library, and we showcase several real-world image processing applications that use scikit-image. More information can be found on the project homepage, http:",
-        "url": "https://doi.org/10.7717/peerj.453",
-        "publishedAt": "2014-06-19T00:00:00.000Z",
-        "source": "PeerJ",
-        "authors": [
-          "Stéfan van der Walt",
-          "Johannes L. Schönberger",
-          "Juan Nunez-Iglesias",
-          "François Boulogne",
-          "Joshua Warner"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://doi.org/10.7717/peerj.453"
-        },
-        "metrics": {
-          "citedByCount": 8522
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 1638,
-          "previousValue": 1281,
-          "delta": 357,
-          "growthRate": 0.2787,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 361,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2900756811",
-        "kind": "paper",
-        "title": "Minimal information for studies of extracellular vesicles 2018 (MISEV2018): a position statement of the International Society for Extracellular Vesicles and update of the MISEV2014 guidelines",
-        "summary": "The last decade has seen a sharp increase in the number of scientific publications describing physiological and pathological functions of extracellular vesicles (EVs), a collective term covering various subtypes of cell-released, membranous structures, called exosomes, microvesicles, microparticles, ectosomes, oncosomes, apoptotic bodies, and many other names. However, specific issues arise when working with these entities, whose size and amount often make them difficult to obtain as relatively pure preparations, and to characterize properly. The International Society for Extracellular Vesicle",
-        "url": "https://doi.org/10.1080/20013078.2018.1535750",
-        "publishedAt": "2018-11-23T00:00:00.000Z",
-        "source": "Journal of Extracellular Vesicles",
-        "authors": [
-          "Clotilde Théry",
-          "Kenneth Whitaker Witwer",
-          "Elena Aïkawa",
-          "María José Alcaraz",
-          "Johnathon David Anderson"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://www.tandfonline.com/doi/pdf/10.1080/20013078.2018.1535750?needAccess=true"
-        },
-        "metrics": {
-          "citedByCount": 11944
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 1745,
-          "previousValue": 1399,
-          "delta": 346,
-          "growthRate": 0.2473,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 350,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2104549677",
-        "kind": "paper",
-        "title": "A global reference for human genetic variation",
-        "summary": "The 1000 Genomes Project set out to provide a comprehensive description of common human genetic variation by applying whole-genome sequencing to a diverse set of individuals from multiple populations. Here we report completion of the project, having reconstructed the genomes of 2,504 individuals from 26 populations using a combination of low-coverage whole-genome sequencing, deep exome sequencing, and dense microarray genotyping. We characterized a broad spectrum of genetic variation, in total over 88 million variants (84.7 million single nucleotide polymorphisms (SNPs), 3.6 million short inse",
-        "url": "https://doi.org/10.1038/nature15393",
-        "publishedAt": "2015-09-30T00:00:00.000Z",
-        "source": "Nature",
-        "authors": [
-          "Corresponding authors",
-          "Adam Auton",
-          "Gonçalo Rocha Abecasis",
-          "David Altshuler",
-          "Richard Michael Durbin"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://www.nature.com/articles/nature15393.pdf"
-        },
-        "metrics": {
-          "citedByCount": 19878
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 2515,
-          "previousValue": 2201,
-          "delta": 314,
-          "growthRate": 0.1427,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 318,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W3029661147",
-        "kind": "paper",
-        "title": "The mutational constraint spectrum quantified from variation in 141,456 humans",
-        "summary": "Genetic variants that inactivate protein-coding genes are a powerful source of information about the phenotypic consequences of gene disruption: genes that are crucial for the function of an organism will be depleted of such variants in natural populations, whereas non-essential genes will tolerate their accumulation. However, predicted loss-of-function variants are enriched for annotation errors, and tend to be found at extremely low frequencies, so their analysis requires careful variant annotation and very large sample sizes1. Here we describe the aggregation of 125,748 exomes and 15,708 ge",
-        "url": "https://doi.org/10.1038/s41586-020-2308-7",
-        "publishedAt": "2020-05-27T00:00:00.000Z",
-        "source": "Nature",
-        "authors": [
-          "Konrad J. Karczewski",
-          "Laurent C. Francioli",
-          "Grace Tiao",
-          "Beryl B. Cummings",
-          "Jessica Alföldi"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://www.nature.com/articles/s41586-020-2308-7.pdf"
-        },
-        "metrics": {
-          "citedByCount": 10497
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 1705,
-          "previousValue": 1393,
-          "delta": 312,
-          "growthRate": 0.224,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 316,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2135894974",
-        "kind": "paper",
-        "title": "Nonparametric statistical testing of EEG- and MEG-data",
-        "summary": "",
-        "url": "https://doi.org/10.1016/j.jneumeth.2007.03.024",
-        "publishedAt": "2007-04-11T00:00:00.000Z",
-        "source": "Journal of Neuroscience Methods",
-        "authors": [
-          "Eric Maris",
-          "Robert Oostenveld"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://repository.ubn.ru.nl/bitstream/handle/2066/56430/1/56430.pdf"
-        },
-        "metrics": {
-          "citedByCount": 9464
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 1236,
-          "previousValue": 990,
-          "delta": 246,
-          "growthRate": 0.2485,
-          "available": true
-        },
-        "relevanceKeywords": [
-          "neuroscience"
-        ],
-        "signalScore": 258,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2024165284",
-        "kind": "paper",
-        "title": "Tensor Decompositions and Applications",
-        "summary": "This survey provides an overview of higher-order tensor decompositions, their applications, and available software. A tensor is a multidimensional or [Formula: see text]-way array. Decompositions of higher-order tensors (i.e., [Formula: see text]-way arrays with [Formula: see text]) have applications in psychometrics, chemometrics, signal processing, numerical linear algebra, computer vision, numerical analysis, data mining, neuroscience, graph analysis, and elsewhere. Two particular tensor decompositions can be considered to be higher-order extensions of the matrix singular value decompositio",
-        "url": "https://doi.org/10.1137/07070111x",
-        "publishedAt": "2009-08-05T00:00:00.000Z",
-        "source": "SIAM Review",
-        "authors": [
-          "Tamara G. Kolda",
-          "Brett W. Bader"
-        ],
-        "openAccess": {
-          "isOpen": false,
-          "url": ""
-        },
-        "metrics": {
-          "citedByCount": 12666
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 1411,
-          "previousValue": 1199,
-          "delta": 212,
-          "growthRate": 0.1768,
-          "available": true
-        },
-        "relevanceKeywords": [
-          "neuroscience"
-        ],
-        "signalScore": 220,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2322480672",
-        "kind": "paper",
-        "title": "The Problem of Pattern and Scale in Ecology: The Robert H. MacArthur Award Lecture",
-        "summary": "It is argued that the problem of pattern and scale is the central problem in ecology, unifying population biology and ecosystems science, and marrying basic and applied ecology. Applied challenges, such as the prediction of the ecological causes and consequences of global climate change, require the interfacing of phenomena that occur on very different scales of space, time, and ecological organization. Furthermore, there is no single natural scale at which ecological phenomena should be studied; systems generally show characteristic variability on a range of spatial, temporal, and organizatio",
-        "url": "https://doi.org/10.2307/1941447",
-        "publishedAt": "1992-12-01T00:00:00.000Z",
-        "source": "Ecology",
-        "authors": [
-          "Simon A. Levin"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.2307/1941447"
-        },
-        "metrics": {
-          "citedByCount": 8496
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 396,
-          "previousValue": 256,
-          "delta": 140,
-          "growthRate": 0.5469,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 144,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2166073443",
-        "kind": "paper",
-        "title": "FieldTrip: Open Source Software for Advanced Analysis of MEG, EEG, and Invasive Electrophysiological Data",
-        "summary": "This paper describes FieldTrip, an open source software package that we developed for the analysis of MEG, EEG, and other electrophysiological data. The software is implemented as a MATLAB toolbox and includes a complete set of consistent and user-friendly high-level functions that allow experimental neuroscientists to analyze experimental data. It includes algorithms for simple and advanced analysis, such as time-frequency analysis using multitapers, source reconstruction using dipoles, distributed sources and beamformers, connectivity analysis, and nonparametric statistical permutation tests",
-        "url": "https://doi.org/10.1155/2011/156869",
-        "publishedAt": "2010-12-23T00:00:00.000Z",
-        "source": "Computational Intelligence and Neuroscience",
-        "authors": [
-          "Robert Oostenveld",
-          "Pascal Fries",
-          "Eric Maris",
-          "Jan‐Mathijs Schoffelen"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://downloads.hindawi.com/journals/cin/2011/156869.pdf"
-        },
-        "metrics": {
-          "citedByCount": 11469
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 1356,
-          "previousValue": 1224,
-          "delta": 132,
-          "growthRate": 0.1078,
-          "available": true
-        },
-        "relevanceKeywords": [
-          "neuroscience"
-        ],
-        "signalScore": 144,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2116658855",
-        "kind": "paper",
-        "title": "Dissociable Intrinsic Connectivity Networks for Salience Processing and Executive Control",
-        "summary": "Variations in neural circuitry, inherited or acquired, may underlie important individual differences in thought, feeling, and action patterns. Here, we used task-free connectivity analyses to isolate and characterize two distinct networks typically coactivated during functional MRI tasks. We identified a \"salience network,\" anchored by dorsal anterior cingulate (dACC) and orbital frontoinsular cortices with robust connectivity to subcortical and limbic structures, and an \"executive-control network\" that links dorsolateral frontal and parietal neocortices. These intrinsic connectivity networks ",
-        "url": "https://doi.org/10.1523/jneurosci.5587-06.2007",
-        "publishedAt": "2007-02-28T00:00:00.000Z",
-        "source": "Journal of Neuroscience",
-        "authors": [
-          "William W. Seeley",
-          "Vinod Menon",
-          "Alan F. Schatzberg",
-          "Jennifer Keller",
-          "Gary H. Glover"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://www.jneurosci.org/content/jneuro/27/9/2349.full.pdf"
-        },
-        "metrics": {
-          "citedByCount": 8379
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 674,
-          "previousValue": 586,
-          "delta": 88,
-          "growthRate": 0.1502,
-          "available": true
-        },
-        "relevanceKeywords": [
-          "neuroscience",
-          "neural"
-        ],
-        "signalScore": 104,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2031753087",
-        "kind": "paper",
-        "title": "Fractional Brownian Motions, Fractional Noises and Applications",
-        "summary": "Previous article Next article Fractional Brownian Motions, Fractional Noises and ApplicationsBenoit B. Mandelbrot and John W. Van NessBenoit B. Mandelbrot and John W. Van Nesshttps://doi.org/10.1137/1010093PDFBibTexSections ToolsAdd to favoritesExport CitationTrack CitationsEmail SectionsAbout[1] I. Adelman, Long cycles—fact or artifact?, Amer. Economic Rev., 60 (1965), 444–463 Google Scholar[2] William Feller, The asymptotic distribution of the range of sums of independent random variables, Ann. Math. Statistics, 22 (1951), 427–432 MR0042626 0043.34201 CrossrefISIGoogle Scholar[3] I. M. Gel'f",
-        "url": "https://doi.org/10.1137/1010093",
-        "publishedAt": "1968-10-01T00:00:00.000Z",
-        "source": "SIAM Review",
-        "authors": [
-          "Benoît B. Mandelbrot",
-          "John W. Van Ness"
-        ],
-        "openAccess": {
-          "isOpen": false,
-          "url": ""
-        },
-        "metrics": {
-          "citedByCount": 9042
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 511,
-          "previousValue": 428,
-          "delta": 83,
-          "growthRate": 0.1939,
-          "available": true
-        },
-        "relevanceKeywords": [
-          "neuroscience",
-          "brain",
-          "neural",
-          "cortex"
-        ],
-        "signalScore": 103,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W1897139626",
-        "kind": "paper",
-        "title": "Estimating the reproducibility of psychological science",
-        "summary": "Reproducibility is a defining feature of science, but the extent to which it characterizes current research is unknown. We conducted replications of 100 experimental and correlational studies published in three psychology journals using high-powered designs and original materials when available. Replication effects were half the magnitude of original effects, representing a substantial decline. Ninety-seven percent of original studies had statistically significant results. Thirty-six percent of replications had statistically significant results; 47% of original effect sizes were in the 95% con",
-        "url": "https://doi.org/10.1126/science.aac4716",
-        "publishedAt": "2015-08-27T00:00:00.000Z",
-        "source": "Science",
-        "authors": [
-          "Open Science Collaboration"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://discovery.dundee.ac.uk/ws/files/7385883/RPP_SCIENCE_2015.pdf"
-        },
-        "metrics": {
-          "citedByCount": 9656
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 809,
-          "previousValue": 738,
-          "delta": 71,
-          "growthRate": 0.0962,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 75,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2259938310",
-        "kind": "paper",
-        "title": "An integrated encyclopedia of DNA elements in the human genome",
-        "summary": "The human genome encodes the blueprint of life, but the function of the vast majority of its nearly three billion bases is unknown. The Encyclopedia of DNA Elements (ENCODE) project has systematically mapped regions of transcription, transcription factor association, chromatin structure and histone modification. These data enabled us to assign biochemical functions for 80% of the genome, in particular outside of the well-studied protein-coding regions. Many discovered candidate regulatory elements are physically associated with one another and with expressed genes, providing new insights into ",
-        "url": "https://doi.org/10.1038/nature11247",
-        "publishedAt": "2012-09-01T00:00:00.000Z",
-        "source": "Nature",
-        "authors": [
-          "Ian Dunham",
-          "Ewan Birney",
-          "Javier Herrero",
-          "Steven P. Wilder",
-          "Damian Keefe"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://www.nature.com/articles/nature11247.pdf"
-        },
-        "metrics": {
-          "citedByCount": 19179
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 1253,
-          "previousValue": 1198,
-          "delta": 55,
-          "growthRate": 0.0459,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 59,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2977883299",
-        "kind": "paper",
-        "title": "FSL",
-        "summary": "",
-        "url": "https://doi.org/10.1016/j.neuroimage.2011.09.015",
-        "publishedAt": "2011-09-16T00:00:00.000Z",
-        "source": "NeuroImage",
-        "authors": [
-          "Mark Jenkinson",
-          "Christian F. Beckmann",
-          "Timothy E.J. Behrens",
-          "Mark W. Woolrich",
-          "Stephen M. Smith"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://www.sciencedirect.com/science/article/pii/S1053811911010603"
-        },
-        "metrics": {
-          "citedByCount": 13014
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 1553,
-          "previousValue": 1498,
-          "delta": 55,
-          "growthRate": 0.0367,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 59,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2004293194",
-        "kind": "paper",
-        "title": "Whole Brain Segmentation: Automated labeling of neuroanatomical structures in the human brain",
-        "summary": "",
-        "url": "https://doi.org/10.1016/s0896-6273(02)00569-x",
-        "publishedAt": "2002-01-01T00:00:00.000Z",
-        "source": "Neuron",
-        "authors": [
-          "Bruce R. Fischl",
-          "David H. Salat",
-          "Evelina Busa",
-          "Marilyn Albert",
-          "Megan Dieterich"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://www.cell.com/article/S089662730200569X/pdf"
-        },
-        "metrics": {
-          "citedByCount": 9658
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 698,
-          "previousValue": 644,
-          "delta": 54,
-          "growthRate": 0.0839,
-          "available": true
-        },
-        "relevanceKeywords": [
-          "brain"
-        ],
-        "signalScore": 62,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2125001590",
-        "kind": "paper",
-        "title": "Mixed-effects modeling with crossed random effects for subjects and items",
-        "summary": "",
-        "url": "https://doi.org/10.1016/j.jml.2007.12.005",
-        "publishedAt": "2008-03-04T00:00:00.000Z",
-        "source": "Journal of Memory and Language",
-        "authors": [
-          "R. Harald Baayen",
-          "Douglas J. Davidson",
-          "Douglas M. Bates"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://pure.mpg.de/pubman/item/item_60973_2/component/file_60974/Baayen_2008_mixed.pdf"
-        },
-        "metrics": {
-          "citedByCount": 9938
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 680,
-          "previousValue": 637,
-          "delta": 43,
-          "growthRate": 0.0675,
-          "available": true
-        },
-        "relevanceKeywords": [],
-        "signalScore": 47,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W2058046532",
-        "kind": "paper",
-        "title": "Automated Anatomical Labeling of Activations in SPM Using a Macroscopic Anatomical Parcellation of the MNI MRI Single-Subject Brain",
-        "summary": "",
-        "url": "https://doi.org/10.1006/nimg.2001.0978",
-        "publishedAt": "2002-01-01T00:00:00.000Z",
-        "source": "NeuroImage",
-        "authors": [
-          "Nathalie Tzourio‐Mazoyer",
-          "Brigitte Landeau",
-          "Dimitri Papathanassiou",
-          "Fabrice Crivello",
-          "Olivier Etard"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://normandie-univ.hal.science/hal-05462925/document"
-        },
-        "metrics": {
-          "citedByCount": 17610
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 1058,
-          "previousValue": 1028,
-          "delta": 30,
-          "growthRate": 0.0292,
-          "available": true
-        },
-        "relevanceKeywords": [
-          "brain"
-        ],
-        "signalScore": 38,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W4408874428",
-        "kind": "paper",
-        "title": "Quantifying brain-wide cerebrospinal fluid flow dynamics using slow-flow-sensitized phase-contrast MRI",
-        "summary": "Cerebrospinal fluid (CSF) flow is a key component of the brain’s waste clearance system. However, our understanding of CSF flow in the human brain is limited due to a lack of non-invasive tools for measuring slow flow. Here, we propose a CSF flowmetry technique using phase-contrast Magnetic Resonance Imaging (MRI) combined with a slow-flow-sensitized echo planar imaging (EPI) acquisition. It achieves high sensitivity in measuring slow CSF flow (e.g., 100 μm/s) compared to conventional phase-contrast MRI, and demonstrates the feasibility of quantitative measurement of the slow-flow velocity and",
-        "url": "https://doi.org/10.1162/imag.a.1487",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "source": "Imaging Neuroscience",
-        "authors": [
-          "Zijing Dong",
-          "Fuyixue Wang",
-          "Amelia Strom",
-          "Korbinian Eckstein",
-          "Beata Bachrátá"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://doi.org/10.1162/imag.a.1487"
-        },
-        "metrics": {
-          "citedByCount": 14
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 13,
-          "previousValue": 1,
-          "delta": 12,
-          "growthRate": 12,
-          "available": true
-        },
-        "relevanceKeywords": [
-          "neuroscience",
-          "brain"
-        ],
-        "signalScore": 28,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W4408337735",
-        "kind": "paper",
-        "title": "Local and distributed information coding in the ventral stream",
-        "summary": "Neuroscience is replete with evidence that cognitive representations are distributed across many cortical regions. Yet, the scale and content of such distributed processing are unclear. Do findings of widespread information coding suggest a large-scale “forest” of regions interacting to represent information or instead imply a multitude of small-scale “trees,” processing information as independent units? To investigate this distinction, we used visual and semantic representational analysis of fMRI data from 60 participants viewing everyday objects in multiple task contexts, and we examined the",
-        "url": "https://doi.org/10.1162/imag.a.1488",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "source": "Imaging Neuroscience",
-        "authors": [
-          "Paul C. Bogdan",
-          "Cortney M. Howard",
-          "Kirsten D Gillette",
-          "Roberto Eduardo Luis Cabeza",
-          "Simon W. Davis"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://doi.org/10.1162/imag.a.1488"
-        },
-        "metrics": {
-          "citedByCount": 1
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 1,
-          "previousValue": 0,
-          "delta": 1,
-          "growthRate": 1,
-          "available": true
-        },
-        "relevanceKeywords": [
-          "neuroscience",
-          "brain"
-        ],
-        "signalScore": 17,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      },
-      {
-        "section": "papers",
-        "id": "https://openalex.org/W4411322530",
-        "kind": "paper",
-        "title": "Overnight circuit remodeling enables the onset of caregiving in juveniles",
-        "summary": "Dedicated neural circuits control social behaviors, yet when and how these circuits become functional during development remains poorly understood. Here we show that the capacity for alloparental caregiving emerges in juvenile mice of both sexes between postnatal days (P) 14 and 15, independently of prior pup exposure. This coincides with the onset of pup-induced activity in galanin-expressing medial preoptic area (MPOA Gal) neurons, a population essential for parental behavior in adulthood. Chemogenetic silencing of MPOA Gal neurons abolishes juvenile caregiving. Circuit analyses reveal rapid",
-        "url": "https://doi.org/10.1038/s41593-026-02522-7",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "source": "Nature Neuroscience",
-        "authors": [
-          "Bradley B. Jamieson",
-          "Maxwell Xiangheng Chen",
-          "Lina S H El Rasheed",
-          "Phoebe M. Claxton",
-          "Swang Liang"
-        ],
-        "openAccess": {
-          "isOpen": true,
-          "url": "https://www.nature.com/articles/s41593-026-02522-7.pdf"
-        },
-        "metrics": {
-          "citedByCount": 3
-        },
-        "trend": {
-          "metric": "citations_by_year",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": 2,
-          "previousValue": 1,
-          "delta": 1,
-          "growthRate": 1,
-          "available": true
-        },
-        "relevanceKeywords": [
-          "neuroscience",
-          "neural"
-        ],
-        "signalScore": 17,
-        "access": {
-          "metric": "access_views",
-          "currentYear": 2026,
-          "previousYear": 2025,
-          "currentValue": null,
-          "previousValue": null,
-          "delta": null,
-          "growthRate": null,
-          "available": false,
-          "reason": "access metrics not configured"
-        }
-      }
-    ]
+    "growingCitationPapers": []
   }
 }
